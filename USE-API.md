@@ -1,17 +1,17 @@
 # connpass
 
-- [ホームページ](https://connpass.com/)
-- [利用規約 - connpass](https://connpass.com/term/)
-- [APIリファレンス](https://connpass.com/about/api/)
+- [homepage](https://connpass.com/)
+- [term](https://connpass.com/term/)
+- [reference](https://connpass.com/about/api/)
 
 # Doorkeeper
 
-- [ホームページ](https://www.doorkeeper.jp/)
-- [利用規約 - connpass](https://www.doorkeeper.jp/terms)
-- [APIリファレンス](https://www.doorkeeperhq.com/developer/api)
+- [homepage](https://www.doorkeeper.jp/)
+- [term](https://www.doorkeeper.jp/terms)
+- [reference](https://www.doorkeeperhq.com/developer/api)
 
 # ATDN
 
-- [ホームページ](https://atnd.org/)
-- [利用規約 - connpass](https://atnd.org/help/terms/)
-- [APIリファレンス](http://api.atnd.org/)
+- [homepage](https://atnd.org/)
+- [term](https://atnd.org/help/terms/)
+- [reference](http://api.atnd.org/)
