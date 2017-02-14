@@ -19,3 +19,6 @@ make migrate/up
 school
 dev_appserver.py --port=8001 ./app
 ```
+
+# TIPS
+[Google Coud Storage はローカルの開発サーバでエミュレートできない](http://pospome.hatenablog.com/entry/20160810/1470818674)
