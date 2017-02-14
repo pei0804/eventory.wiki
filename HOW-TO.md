@@ -16,5 +16,5 @@ make migrate/up
 - [doc2](https://cloud.google.com/appengine/docs/go/tools/local-devserver-command)
 
 ```
-dev_appserver.py --storage_path=./app/dbconfig.conf --port=8001
+dev_appserver.py --storage_path=./app/dbconfig.conf --port=8001 ./app
 ```
