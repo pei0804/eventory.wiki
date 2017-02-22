@@ -1,1 +1,1 @@
-[iTunes](https://linkmaker.itunes.apple.com/ja-jp/details/1194029971?country=jp&mediaType=ios_apps&term=eventory)
+[iTunes Link](https://linkmaker.itunes.apple.com/ja-jp/details/1194029971?country=jp&mediaType=ios_apps&term=eventory)
