@@ -1,8 +1,5 @@
 # API設計
 
-
-[Swagger APIドキュメント](https://app.swaggerhub.com/api/tikasan/eventory/2.1)
-
 ## HTTP ステータスコード(eventoryにおいての認識)
 
 ### 200 OK
