@@ -76,21 +76,39 @@ curl -i \
 curl -XPOST -i \
     "http://localhost:8080/api/v2/users/tmp?client_version=1&platform=ios&identifier=00000000-0000-0000-0000-000000000000"
 
+curl -XPOST -i \
+    "https://eventory-test.appspot.com/api/v2/users/tmp?client_version=1&platform=ios&identifier=00000000-0000-0000-0000-000000000000"
+
 // 正規ユーザー作成
 curl -XPOST -i \
     -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
     "http://localhost:8080/api/v2/users/new?email=satak47cpc@gmail.com&identifier=00000000-0000-0000-0000-000000000000"
+
+curl -XPOST -i \
+    -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
+    "https://eventory-test.appspot.com/api/v2/users/new?email=satak47cpc@gmail.com&identifier=00000000-0000-0000-0000-000000000000"
 
 // クライントの状態更新
 curl -XPUT -i \
     -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
     "http://localhost:8080/api/v2/users/status?client_version=1&platform=ios”
 
+curl -XPUT -i \
+    -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
+    "https://eventory-test.appspot.com/api/v2/users/status?client_version=1&platform=ios”
+
 // イベント取得
 curl -i \
     -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
     "http://localhost:8080/api/v2/events/new?q=&page=1&sort="
+
+curl -i -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" "http://localhost:8080/api/v2/events/new?q=&page=1&sort="
+
+curl -i \
+    -H "X-Authorization: bba9c15c4285935987dd15c1b949317507403458be30bf6bd9fb2ea45c5cfc9a" \
+    "https://eventory-test.appspot.com/api/v2/events/new?q=&page=1&sort="
 ```
+
 
 ## 参考文献
 
