@@ -1,23 +1,21 @@
-## ユーザー認証
+[eventoryのswaggerへのリンク](https://app.swaggerhub.com/apis/tikasan/eventory)
 
-### 仮ユーザー作成フロー
+## 仮ユーザー作成フロー
 
 /users/tmpへリクエストを投げる  
-↓  
-返ってくるtokenを端末に保存する。(keychainのようなものに)  
-今後のやり取りは、そのtokenをHeaderに含めることでユーザーを識別する。
 
-### 正規ユーザー登録フロー
+## 正規ユーザー登録フロー
 
 /users/new  
-↓  
-メールからユーザIDを一意に発見し、そのユーザーの持っている端末のidentifierをチェックして、既に登録済みの端末なら、新規Tokenを発行せずに、処理が完了したことだけを通知する。  
 
-### 端末間の共有
+## 端末間の共有
 
-/users/new  
-↓  
-メールからユーザIDを一意に発見し、そのユーザーの持っている端末のidentifierをチェックして、もし同じidentifierがなければ、新規にTokenを発行して返す。
+/users/login 
+
+## ユーザーのステータス更新
+
+/users/status
+
 
 #### SNS Authで欲しい情報
 主に使用しているメールアドレス（現時点では複数メールアドレスは許容しない）
