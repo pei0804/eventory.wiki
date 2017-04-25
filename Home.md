@@ -1,6 +1,6 @@
 ## APIドキュメント
-- [/users](https://github.com/tikasan/eventory/wiki/users)
-- [/events](https://github.com/tikasan/eventory/wiki/events)
+- [/users(一部完了)](https://github.com/tikasan/eventory/wiki/users)
+- [/events(一部完了)](https://github.com/tikasan/eventory/wiki/events)
 - [/genres](https://github.com/tikasan/eventory/wiki/genres)
 - [/cron](https://github.com/tikasan/eventory/wiki/cron)
 - [/prefs](https://github.com/tikasan/eventory/wiki/prefs)
