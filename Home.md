@@ -1,1 +1,6 @@
-[iTunes Link](https://linkmaker.itunes.apple.com/ja-jp/details/1194029971?country=jp&mediaType=ios_apps&term=eventory)
+APIドキュメント
+[/users](https://github.com/tikasan/eventory/wiki/users)
+[/events](https://github.com/tikasan/eventory/wiki/events)
+[/genres](https://github.com/tikasan/eventory/wiki/genres)
+[/cron](https://github.com/tikasan/eventory/wiki/cron)
+[/prefs](https://github.com/tikasan/eventory/wiki/prefs)
