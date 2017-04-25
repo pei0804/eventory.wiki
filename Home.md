@@ -1,4 +1,4 @@
-APIドキュメント
+## APIドキュメント
 - [/users](https://github.com/tikasan/eventory/wiki/users)
 - [/events](https://github.com/tikasan/eventory/wiki/events)
 - [/genres](https://github.com/tikasan/eventory/wiki/genres)
@@ -6,7 +6,9 @@ APIドキュメント
 - [/prefs](https://github.com/tikasan/eventory/wiki/prefs)
 - [API設計方針](https://github.com/tikasan/eventory/wiki/API)
 
-Swaggerの使い方
+## Swaggerの使い方
 - [swagger](https://github.com/tikasan/eventory/wiki/swagger)
 
-アップストア情報
+## アップストア情報
+- Android
+- iOS
