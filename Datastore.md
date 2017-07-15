@@ -29,3 +29,4 @@
 - [lyokato/go-appengine-boilerplate](https://github.com/lyokato/go-appengine-boilerplate)
 - [laco0416/lacolaco-sandbox](https://github.com/laco0416/lacolaco-sandbox)
 - [Golang basics with Google Datastore](https://stevenlu.com/posts/2015/03/23/google-datastore-with-golang/)
+- [goon-practice](https://github.com/raindrop-aqua/learn-go/tree/master/goon-practice)
