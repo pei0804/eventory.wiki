@@ -3,6 +3,7 @@
 - [データストアのクエリ  |  Cloud Datastore のドキュメント  |  Google Cloud Platform](https://cloud.google.com/datastore/docs/concepts/queries?hl=ja#datastore-array-value-inequality-range-go)
 - [The datastore package  |  App Engine standard environment for Go  |  Google Cloud Platform](https://cloud.google.com/appengine/docs/standard/go/datastore/reference#index)
 - [整合性について](https://cloud.google.com/datastore/docs/articles/balancing-strong-and-eventual-consistency-with-google-cloud-datastore/?hl=ja)
+- [Google Cloud Datastoreでのデータ整理の考え方](https://cloudplatform-jp.googleblog.com/2015/08/google-cloud-datastore.html)
 
 # ユーザー
 
