@@ -21,7 +21,7 @@
 - [Go+GAE+Cloud Datastoreで簡単なREST APIを構築](http://qiita.com/silverfox/items/81769425e51f24e676d2)
 - [GAE/Goの自動キャッシュ付きDatastoreライブラリGoonを使う](http://qiita.com/soundTricker/items/194d4067b0e145544b56)
 - [GAE/Go トランザクション](http://knightso.hateblo.jp/entry/2014/06/02/102029)
-
-***トラブル***
-
+- [（継続的に追記）Datastore/Go のデータ設計のコツ](http://pospome.hatenablog.com/entry/2017/02/05/171635)
 - [DatastoreからGetした時に余計なPropertyがある場合エラーになるが無視してもいい - Qiita](http://qiita.com/vvakame/items/e017e7d955f82ddd8af1)
+
+## ソース
