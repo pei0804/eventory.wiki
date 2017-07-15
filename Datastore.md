@@ -2,6 +2,7 @@
 
 - [データストアのクエリ  |  Cloud Datastore のドキュメント  |  Google Cloud Platform](https://cloud.google.com/datastore/docs/concepts/queries?hl=ja#datastore-array-value-inequality-range-go)
 - [The datastore package  |  App Engine standard environment for Go  |  Google Cloud Platform](https://cloud.google.com/appengine/docs/standard/go/datastore/reference#index)
+- [整合性について](https://cloud.google.com/datastore/docs/articles/balancing-strong-and-eventual-consistency-with-google-cloud-datastore/?hl=ja)
 
 # ユーザー
 
@@ -15,6 +16,11 @@
 - [Cloud Datastore 活用術](https://sinmetal-slide.appspot.com/2016/gaejanight0607/gaejanight0607.slide#1)
 - [GAE/Goのdatastoreの挙動について - Qiita](http://qiita.com/vvakame/items/f98b5189b302cd729734)
 - [Cloud Datastoreをざっくり理解する - ぺい](http://tikasan.hatenablog.com/entry/2017/07/15/202449)
+- [GAE/Go Datastore特有の機能~PropertyLoadSaver~](http://knightso.hateblo.jp/entry/2014/06/04/084324)
+- [GAE/Go Ancestorクエリについて](http://knightso.hateblo.jp/entry/2014/08/28/083545)
+- [Go+GAE+Cloud Datastoreで簡単なREST APIを構築](http://qiita.com/silverfox/items/81769425e51f24e676d2)
+- [GAE/Goの自動キャッシュ付きDatastoreライブラリGoonを使う](http://qiita.com/soundTricker/items/194d4067b0e145544b56)
+- [GAE/Go トランザクション](http://knightso.hateblo.jp/entry/2014/06/02/102029)
 
 ***トラブル***
 
