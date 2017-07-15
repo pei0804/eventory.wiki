@@ -5,9 +5,7 @@
 - [整合性について](https://cloud.google.com/datastore/docs/articles/balancing-strong-and-eventual-consistency-with-google-cloud-datastore/?hl=ja)
 - [Google Cloud Datastoreでのデータ整理の考え方](https://cloudplatform-jp.googleblog.com/2015/08/google-cloud-datastore.html)
 
-# ユーザー
-
-***使い方***
+# 有志記事
 
 - [GAE/Go - Datastoreでの保存、取得、更新、削除 - The Round](http://knightso.hateblo.jp/entry/2014/05/19/102249)
 - [GCP上のKey-Value型データベースCloud Datastore | Think IT（シンクイット）](https://thinkit.co.jp/story/2015/02/05/5594)
