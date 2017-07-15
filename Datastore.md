@@ -25,3 +25,8 @@
 - [DatastoreからGetした時に余計なPropertyがある場合エラーになるが無視してもいい - Qiita](http://qiita.com/vvakame/items/e017e7d955f82ddd8af1)
 
 ## ソース
+
+- [keima/machiasobi-tools](https://github.com/keima/machiasobi-tools)
+- [lyokato/go-appengine-boilerplate](https://github.com/lyokato/go-appengine-boilerplate)
+- [laco0416/lacolaco-sandbox](https://github.com/laco0416/lacolaco-sandbox)
+- [Golang basics with Google Datastore](https://stevenlu.com/posts/2015/03/23/google-datastore-with-golang/)
