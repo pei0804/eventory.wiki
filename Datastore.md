@@ -35,3 +35,4 @@
 ***参考になるやつ***
 - [プッシュ通知](https://github.com/Logiraptor/nemesis/blob/1c5afb99883ad50dbc5fcaf3c079730886c3f72d/gae/push.go)
 - [エラーハンドリング](https://github.com/grapswiz/board-gamers-refactor/blob/master/api/src/app/shop_model.go)
+- [色んな種類のプロパティ](https://github.com/info-matopush/GoodJob/blob/f1fbc10da19ea56e86e20a6f13674ea718422116/src/data/endpoint/endpoint.go)
