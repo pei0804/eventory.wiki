@@ -37,3 +37,4 @@
 - [エラーハンドリング](https://github.com/grapswiz/board-gamers-refactor/blob/master/api/src/app/shop_model.go)
 - [色んな種類のプロパティ](https://github.com/info-matopush/GoodJob/blob/f1fbc10da19ea56e86e20a6f13674ea718422116/src/data/endpoint/endpoint.go)
 - [クエリの投げ方](https://github.com/siocchi/etango/blob/047436825364eaa4f360587910f19cb2dbe0feec/api/db_goon.go)
+- [模範回答っぽいやつ](https://github.com/sinmetal/gcpug/blob/develop/src/gcpug/pugevent.go)
