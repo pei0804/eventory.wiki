@@ -22,6 +22,7 @@
 - [GAE/Go トランザクション](http://knightso.hateblo.jp/entry/2014/06/02/102029)
 - [（継続的に追記）Datastore/Go のデータ設計のコツ](http://pospome.hatenablog.com/entry/2017/02/05/171635)
 - [DatastoreからGetした時に余計なPropertyがある場合エラーになるが無視してもいい - Qiita](http://qiita.com/vvakame/items/e017e7d955f82ddd8af1)
+- [GAE Datastore について - Sojiro’s Blog](http://blog.sojiro.me/blog/2016/08/07/about-gae-datastore/)
 
 ## ソース
 
